@@ -1,0 +1,95 @@
+{
+  "decisions": [
+    {
+      "agent": "product_manager",
+      "decision": "product_spec_created",
+      "rationale": "A straightforward CRM for small businesses to manage contacts, track interactions, and visualize their sales pipeline.",
+      "data": {
+        "features": 6,
+        "user_stories": 6,
+        "must_have": [
+          "User Authentication",
+          "Contact Management",
+          "Contact Notes",
+          "Interaction Logging",
+          "Pipeline View",
+          "Contact Search"
+        ]
+      }
+    },
+    {
+      "agent": "architect",
+      "decision": "architecture_created",
+      "rationale": "15 endpoints across 5 files",
+      "data": {
+        "endpoints": 15
+      }
+    },
+    {
+      "agent": "tech_lead",
+      "decision": "constraints_set",
+      "rationale": "The proposed architecture for Simple CRM is largely sound and adheres to most project contract requirements. Key areas for improvement include ensurin",
+      "data": {
+        "critical_issues": 0,
+        "auth_endpoints": 11,
+        "pagination_required": 3
+      }
+    },
+    {
+      "agent": "qa",
+      "decision": "qa_review_complete",
+      "rationale": "QA score: 70/100",
+      "data": {
+        "score": 70,
+        "blockers": [
+          "Missing 404 handling on GET /contacts/{contact_id}",
+          "Interaction endpoint lacks required 'outcome' field",
+          "Pipeline view does not provide status grouping/counts"
+        ]
+      }
+    },
+    {
+      "agent": "security",
+      "decision": "security_review_complete",
+      "rationale": "Security score: 72/100",
+      "data": {
+        "score": 72
+      }
+    },
+    {
+      "agent": "code_review",
+      "decision": "code_review_complete",
+      "rationale": "Maintainability: 40/100",
+      "data": {
+        "maintainability_score": 40
+      }
+    },
+    {
+      "agent": "performance",
+      "decision": "performance_review_complete",
+      "rationale": "Performance score: 71/100",
+      "data": {
+        "score": 71
+      }
+    },
+    {
+      "agent": "frontend_critic",
+      "decision": "frontend_critic_complete",
+      "rationale": "Design score: 68/100",
+      "data": {
+        "score": 68
+      }
+    },
+    {
+      "agent": "orchestrator",
+      "decision": "pipeline_complete",
+      "rationale": "V6 score: 66/100",
+      "data": {
+        "total_time": 100.85,
+        "can_export": true
+      }
+    }
+  ],
+  "conflicts": [],
+  "shared_context_keys": []
+}
